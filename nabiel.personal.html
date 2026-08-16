@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nabiel — Personal</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap');
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:#080808;color:#eee9e5;
+  font-family:"DM Sans",sans-serif;overflow-x:hidden
+}
+body:after{
+  content:"";position:fixed;width:430px;height:430px;border-radius:50%;
+  background:#641526;filter:blur(150px);opacity:.12;
+  right:-230px;top:15%;pointer-events:none;
+  animation:ambient 9s ease-in-out infinite alternate
+}
+@keyframes ambient{to{transform:translate(-70px,80px) scale(1.12)}}
+.wrap{width:min(880px,88%);margin:auto}
+nav{
+  height:85px;display:flex;align-items:center;justify-content:space-between;
+  border-bottom:1px solid #ffffff10
+}
+.logo{font-size:12px;font-weight:700;letter-spacing:4px}
+.logo span{color:#8f263b}
+nav a{color:#777;text-decoration:none;font-size:11px;letter-spacing:2px}
+nav a:hover{color:#c0475d}
+
+.hero{min-height:680px;display:flex;align-items:center}
+.hero-inner{max-width:700px;animation:show 1s ease both}
+@keyframes show{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
+.kicker{font-size:10px;letter-spacing:5px;color:#963044;margin-bottom:25px}
+h1{
+  font-size:clamp(72px,14vw,135px);line-height:.82;
+  letter-spacing:-7px;margin:0;font-weight:700
+}
+h1 em{
+  font-family:"Playfair Display",serif;font-weight:600;
+  color:#8f263b;letter-spacing:-5px
+}
+.intro{color:#858080;max-width:500px;line-height:1.85;font-size:14px;margin:35px 0}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn{
+  padding:13px 18px;border-radius:9px;text-decoration:none;
+  font-size:11px;font-weight:700;transition:.25s
+}
+.primary{background:#8f263b;color:#fff}
+.secondary{border:1px solid #292329;color:#ccc}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.15)}
+
+section{padding:80px 0;border-top:1px solid #ffffff0d}
+.label{font-size:9px;letter-spacing:4px;color:#8f263b;margin-bottom:18px}
+h2{
+  font-family:"Playfair Display",serif;font-size:38px;
+  font-weight:600;margin:0 0 25px
+}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.about p{color:#858080;line-height:1.9;font-size:14px;margin:0}
+.signature{
+  font-family:"Playfair Display";font-style:italic;
+  color:#a7354d;font-size:31px;margin-top:25px
+}
+.contacts{display:grid;gap:9px}
+.contact{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:17px 18px;border:1px solid #ffffff10;border-radius:10px;
+  color:#eee;text-decoration:none;background:#ffffff03;transition:.25s
+}
+.contact:hover{border-color:#8f263b66;background:#8f263b09}
+.contact small{display:block;color:#666;margin-top:4px}
+.arrow{color:#8f263b}
+
+.quote{
+  padding:85px 0;text-align:center;
+  border-top:1px solid #ffffff0d
+}
+.quote p{
+  font-family:"Playfair Display",serif;font-style:italic;
+  font-size:clamp(25px,4vw,38px);margin:0 auto;
+  max-width:700px;line-height:1.4
+}
+.quote span{
+  display:block;color:#625c5c;font-size:9px;
+  letter-spacing:4px;margin-top:20px
+}
+footer{
+  border-top:1px solid #ffffff0d;padding:28px 0;
+  text-align:center;color:#4f4b4b;font-size:9px;letter-spacing:3px
+}
+@media(max-width:700px){
+  .hero{min-height:600px}
+  .about{grid-template-columns:1fr;gap:40px}
+  h1{letter-spacing:-5px}
+}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<nav>
+  <div class="logo">NABIEL<span>.</span></div>
+  <a href="#contact">CONTACT</a>
+</nav>
+
+<main class="hero">
+  <div class="hero-inner">
+    <div class="kicker">PERSONAL WEBSITE / 2026</div>
+    <h1>Nabiel<br><em>Frebiant.</em></h1>
+    <p class="intro">
+      A quiet little space on the internet.
+      Simple, personal, and made to feel like me.
+    </p>
+    <div class="actions">
+      <a class="btn primary" href="#contact">GET IN TOUCH</a>
+      <a class="btn secondary"
+         href="https://www.instagram.com/nabielvv?igsh=MTh6NmZoMmw0am5tYw==&igsi=MTh6NmZoMmw0am5tYw=="
+         target="_blank" rel="noopener">INSTAGRAM ↗</a>
+    </div>
+  </div>
+</main>
+
+<section>
+  <div class="about">
+    <div>
+      <div class="label">01 — ABOUT</div>
+      <h2>A little about me.</h2>
+      <p>
+        Welcome to my personal space.
+        A simple place to introduce myself, keep a few things close,
+        and share the ways to reach me.
+      </p>
+      <div class="signature">Nabiel.</div>
+    </div>
+
+    <div id="contact">
+      <div class="label">02 — CONNECT</div>
+      <div class="contacts">
+        <a class="contact"
+           href="https://www.instagram.com/nabielvv?igsh=MTh6NmZoMmw0am5tYw==&igsi=MTh6NmZoMmw0am5tYw=="
+           target="_blank" rel="noopener">
+          <div><b>Instagram</b><small>@nabielvv</small></div>
+          <span class="arrow">↗</span>
+        </a>
+
+        <a class="contact"
+           href="https://wa.me/6289688083620"
+           target="_blank" rel="noopener">
+          <div><b>WhatsApp</b><small>0896 8808 3620</small></div>
+          <span class="arrow">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="quote">
+  <p>“Your life. Your choices. Your story.”</p>
+  <span>NABIEL / PERSONAL</span>
+</section>
+
+<footer>NABIEL.F — BLACK &amp; DEEP RED</footer>
+
+</div>
+</body>
+</html>
